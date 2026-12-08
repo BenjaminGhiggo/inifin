@@ -1,0 +1,182 @@
+{
+ "id": "ejemplo",
+ "name": "Ejemplo",
+ "title": "Proyecto de ejemplo",
+ "summary": "Nombres genéricos: reemplaza «NOMBRE DE CARD» e «Índice» por los de tu tema. El índice 2.3 tiene un nivel desplegado, y dentro de él, el 1.2 también.",
+ "start": "Inicio",
+ "end": "Fin",
+ "starLegend": "Índice que viene de una segunda fuente.",
+ "levels": {
+  "": {
+   "cards": [
+    {
+     "name": "NOMBRE DE CARD",
+     "items": [
+      {
+       "name": "Índice 1.1",
+       "done": true
+      },
+      {
+       "name": "Índice 1.2",
+       "done": true
+      },
+      {
+       "name": "Índice 1.3"
+      }
+     ]
+    },
+    {
+     "name": "NOMBRE DE CARD",
+     "items": [
+      {
+       "name": "Índice 2.1"
+      },
+      {
+       "name": "Índice 2.2"
+      },
+      {
+       "name": "Índice 2.3"
+      },
+      {
+       "name": "Índice 2.4",
+       "star": true
+      },
+      {
+       "name": "Índice 2.5"
+      }
+     ]
+    },
+    {
+     "name": "NOMBRE DE CARD",
+     "items": [
+      {
+       "name": "Índice 3.1"
+      },
+      {
+       "name": "Índice 3.2"
+      }
+     ]
+    },
+    {
+     "name": "NOMBRE DE CARD",
+     "items": [
+      {
+       "name": "Índice 4.1"
+      },
+      {
+       "name": "Índice 4.2"
+      },
+      {
+       "name": "Índice 4.3"
+      },
+      {
+       "name": "Índice 4.4"
+      }
+     ]
+    }
+   ]
+  },
+  "2.3": {
+   "cards": [
+    {
+     "name": "NOMBRE DE CARD",
+     "items": [
+      {
+       "name": "Índice 1.1"
+      },
+      {
+       "name": "Índice 1.2"
+      }
+     ]
+    },
+    {
+     "name": "NOMBRE DE CARD",
+     "items": [
+      {
+       "name": "Índice 2.1"
+      },
+      {
+       "name": "Índice 2.2"
+      },
+      {
+       "name": "Índice 2.3"
+      },
+      {
+       "name": "Índice 2.4"
+      }
+     ]
+    },
+    {
+     "name": "NOMBRE DE CARD",
+     "items": [
+      {
+       "name": "Índice 3.1"
+      }
+     ]
+    }
+   ]
+  },
+  "2.3/1.2": {
+   "cards": [
+    {
+     "name": "NOMBRE DE CARD",
+     "items": [
+      {
+       "name": "Índice 1.1"
+      },
+      {
+       "name": "Índice 1.2"
+      },
+      {
+       "name": "Índice 1.3"
+      }
+     ]
+    },
+    {
+     "name": "NOMBRE DE CARD",
+     "items": [
+      {
+       "name": "Índice 2.1"
+      },
+      {
+       "name": "Índice 2.2"
+      }
+     ]
+    },
+    {
+     "name": "NOMBRE DE CARD",
+     "items": [
+      {
+       "name": "Índice 3.1"
+      },
+      {
+       "name": "Índice 3.2"
+      },
+      {
+       "name": "Índice 3.3"
+      },
+      {
+       "name": "Índice 3.4"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "related": [],
+ "notes": [
+  {
+   "title": "Cómo agregar un proyecto",
+   "items": [
+    "Crea docs/projects/<id>.json con la misma forma que este archivo.",
+    "Agrega el id a la lista de docs/projects/index.json."
+   ]
+  },
+  {
+   "title": "Niveles",
+   "items": [
+    "La clave \"\" es el nivel 1. La clave \"2.3\" es el despliegue del índice 2.3, y \"2.3/1.2\" el de su índice 1.2."
+   ]
+  }
+ ]
+}
